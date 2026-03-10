@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THE TIMELINE BE WILD</title>
+
+<style>
+html, body{
+margin:0;
+padding:0;
+background:#000;
+font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+overflow-x:hidden;
+}
+
+.page{
+width:100%;
+max-width:480px;
+margin:auto;
+background:#000;
+}
+
+.banner{
+display:flex;
+justify-content:center;
+padding:10px 0;
+}
+
+.video-box{
+width:100%;
+}
+
+video{
+width:100%;
+max-height:75vh;
+object-fit:contain;
+display:block;
+}
+</style>
+</head>
+
+<body>
+
+<div class="page">
+
+<div class="banner">
+<script>
+atOptions = {
+'key':'3d2536e510a65bc49ee91fcc993c751e',
+'format':'iframe',
+'height':50,
+'width':320,
+'params':{}
+};
+</script>
+<script src="https://possessedannihilation.com/3d2536e510a65bc49ee91fcc993c751e/invoke.js"></script>
+</div>
+
+<div class="video-box">
+<video id="player" controls muted playsinline preload="metadata">
+<source id="videoSource" src="" type="video/mp4">
+</video>
+</div>
+
+<div class="banner">
+<script>
+atOptions = {
+'key':'3d2536e510a65bc49ee91fcc993c751e',
+'format':'iframe',
+'height':50,
+'width':320,
+'params':{}
+};
+</script>
+<script src="https://possessedannihilation.com/3d2536e510a65bc49ee91fcc993c751e/invoke.js"></script>
+</div>
+
+</div>
+
+<script>
+(function(){
+const params=new URLSearchParams(window.location.search);
+let video=params.get("v");
+
+if(video){
+if(!video.startsWith("http")){
+video="https://cdn.videy.co/"+video;
+}
+}else{
+video="https://cdn.videy.co/QCY4wUNX1.mp4";
+}
+
+document.getElementById("videoSource").src=video;
+document.getElementById("player").load();
+})();
+</script>
+
+</body>
+</html>
